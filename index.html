@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="secaoLogin">
+        <div class="card">
+            <h2>Login</h2>
+            <input type="text" id="usuario" placeholder="Usuário">
+            <input type="password" id="senha" placeholder="Senha">
+            <button id="btnLogin">Acessar</button>
+        </div>
+    </section>
+
+    <section id="secaoApp" class="hidden">
+        <div class="card">
+            <header>
+                <span id="nomeUsuario"></span>
+                <button id="btnLogout">Logout</button>
+            </header>
+
+            <h2>Carrinho</h2>
+
+            <input type="text" id="nomeProduto" placeholder="Produto">
+            <input type="number" id="precoProduto" placeholder="Preço">
+            <button id="btnAdicionar">Adicionar</button>
+
+            <ul id="lista"></ul>
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
